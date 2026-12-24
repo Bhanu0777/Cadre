@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Cadre</string>
+    <string name="cd_shutter">Take photo</string>
+    <string name="cd_record">Record video</string>
+    <string name="cd_stop_record">Stop recording</string>
+    <string name="cd_scan_scene">Scan scene composition</string>
+    <string name="cd_draw_frame">Draw custom frame</string>
+    <string name="cd_open_roll">Open film roll</string>
+    <string name="cd_switch_camera">Switch camera lens</string>
+    <string name="cd_import_photo">Import photo from library</string>
+    <string name="cd_grid_toggle">Toggle composition grid</string>
+    <string name="cd_aspect_toggle">Change aspect ratio frame</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Camera settings</string>
+    <string name="cd_compare">Hold to compare original</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_share">Share photo</string>
+    <string name="cd_delete">Delete photo</string>
+    <string name="cd_edit">Edit photo</string>
+    <string name="cd_save">Save photo</string>
+    <string name="label_scan">SCAN</string>
+    <string name="label_draw">DRAW</string>
+    <string name="label_roll">Roll</string>
+    <string name="label_looks">Looks</string>
+    <string name="label_camera">Camera</string>
+    <string name="label_photo_mode">PHOTO</string>
+    <string name="label_video_mode">VIDEO</string>
+    <string name="label_film_roll_title">Film Roll</string>
+    <string name="label_looks_title">Film Stock</string>
+    <string name="label_editor_title">Darkroom</string>
+    <string name="hint_draw_frame">Drag across the scene to frame your subject</string>
+    <string name="error_scan_failed">Couldn\'t analyze scene right now. Check connection and try again.</string>
+    <string name="camera_permission_rationale">Enable the camera for a live viewfinder, or continue exploring with curated scenes.</string>
+    <string name="msg_saved_to_gallery">Saved to your photo library</string>
+    <string name="msg_saved_to_roll">Saved to Film Roll</string>
+</resources>

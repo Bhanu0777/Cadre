@@ -1,0 +1,6 @@
+{
+  "name": "Cadre",
+  "description": "AI-guided framing camera, video studio, and film editor that reads light, subject, and composition before you shoot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
